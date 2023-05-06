@@ -152,7 +152,10 @@ IR <.. CFG
 
 ```
 
-All the above interfaces have a default implementation. Since they are all interfaces and they all rely on interfaces, you can easily substitute my default implementation by your own implementation of one part without haveing to change any other part.
+All the above interfaces have a default implementation. 
+
+
+Since they are all interfaces and they all rely on interfaces, you can easily substitute my default implementation by your own implementation of one part without having to modify any other part.
 
 
 
